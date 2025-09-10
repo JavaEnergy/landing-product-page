@@ -1,0 +1,259 @@
+body { 
+    padding: 0 20px; /* Add padding to the left and right */
+    background-color: #f9f7fd; /* Light purple background for the entire page */
+    font-family: 'Arial', sans-serif;
+}
+
+header {
+    background-color: transparent; /* Remove blue background */
+    color: white;
+    padding: 40px 20px; /* Adjust padding if needed */
+    text-align: center;
+    border-bottom: 5px solid #0056b3; /* Added a modern border effect */
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-item {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s; /* Added box-shadow transition */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.product-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Enhanced shadow on hover */
+}
+
+/* Product Card Styles */
+.product-card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Contact Details */
+.contact-details {
+    background: #fff;
+    padding: 30px; /* Increased padding */
+    border-radius: 10px; /* Softer corners */
+    margin-top: 30px; /* Increased margin */
+    text-align: center; /* Center-align text */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+}
+
+.contact-details h2 {
+    margin-top: 0;
+    font-size: 1.8rem; /* Slightly larger heading */
+}
+
+/* WhatsApp Icon */
+.whatsapp-icon {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    border-radius: 50%;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+}
+
+.whatsapp-icon:hover {
+    background-color: #128C7E;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 30px 20px; /* Increased padding */
+    background-color: #212529; /* Darker footer for contrast */
+    color: white;
+    font-size: 0.9rem; /* Slightly smaller text for a modern look */
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.whatsapp-btn {
+    background: #25D366;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    width: fit-content;
+}
+
+.whatsapp-btn:hover { 
+    background: #128C7E; 
+    color: #fff; 
+}
+
+/* Modal styles */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 1000;
+}
+
+.modal.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    animation: modalFadeIn 0.3s ease;
+}
+
+.modal-header {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.modal-body {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #666;
+}
+
+.modal-close {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    border: none;
+    background: none;
+    padding: 5px;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+
+    .product-item {
+        padding: 10px;
+    }
+
+    .product-list {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Adjust column size */
+        gap: 15px; /* Reduce gap */
+    }
+
+    header {
+        padding: 30px 10px; /* Adjust padding for smaller screens */
+    }
+}
+
+.carousel-item img {
+    height: 500px; /* Adjust height as needed */
+    object-fit: cover; /* Ensure images are properly cropped */
+}
+
+/* Header Section Styles */
+.header-section {
+    background-color: #f9f7fd; /* Light purple background */
+    width: 100%; /* Full width */
+    padding: 60px 0; /* Add vertical padding */
+    border-bottom: 2px solid #ddd; /* Subtle border for separation */
+    transition: background-color 0.3s ease; /* Smooth transition for background color */
+}
+
+.header-section h1 {
+    color: #333; /* Darker text for better visibility */
+    margin-bottom: 20px;
+}
+
+.header-section p {
+    color: #555; /* Subtle gray for the paragraph */
+}
+
+.header-section .whatsapp-btn {
+    margin-top: 20px;
+}
+
+#posterCarousel {
+    max-width: 1200px; /* Limit the width of the carousel */
+    margin: 0 auto; /* Center the carousel */
+    border-radius: 12px; /* Add rounded corners */
+    overflow: hidden; /* Ensure images stay within the rounded corners */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+}
+
+#posterCarousel .carousel-item img {
+    height: 400px; /* Adjust height for a balanced look */
+    object-fit: cover; /* Ensure images are cropped properly */
+    border-radius: 8px; /* Add rounded corners for a modern look */
+}
+
+.container.py-5.text-center {
+    background-color: #ffffff; /* White background for contrast */
+    padding: 60px 20px; /* Add more padding */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.container.py-5.text-center h1 {
+    font-size: 2.5rem; /* Larger font size for better visibility */
+    color: #333; /* Darker text color */
+}
+
+.container.py-5.text-center p {
+    font-size: 1.2rem; /* Slightly larger paragraph text */
+    color: #555; /* Subtle gray for better readability */
+}

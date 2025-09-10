@@ -1,0 +1,31 @@
+{
+  "name": "georgia-building-materials-landing",
+  "version": "1.0.0",
+  "description": "A modern landing page for affordable building materials sourced from Turkey, including elevators.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "npm run build-css && npm run build-js",
+    "build-css": "sass src/styles/main.scss dist/styles/main.css",
+    "build-js": "babel src/scripts/main.js -o dist/scripts/main.js"
+  },
+  "dependencies": {
+    "bootstrap": "^5.1.3",
+    "jquery": "^3.6.0"
+  },
+  "devDependencies": {
+    "babel-cli": "^6.26.0",
+    "babel-preset-env": "^1.7.0",
+    "live-server": "^1.2.1",
+    "sass": "^1.69.5"
+  },
+  "keywords": [
+    "building materials",
+    "elevators",
+    "affordable",
+    "Turkey",
+    "Georgia"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
